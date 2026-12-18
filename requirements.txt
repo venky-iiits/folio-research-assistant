@@ -1,6 +1,7 @@
 fastembed==0.9.0
 gradio==6.30.0
 ipykernel==7.4.0
+langchain-google-genai>=4.4.3
 langchain-huggingface==1.2.3
 langchain-ollama==1.1.0
 langchain-qdrant==1.1.0

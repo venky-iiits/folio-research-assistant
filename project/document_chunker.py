@@ -55,7 +55,11 @@ class DocumentChunker:
         source_name = source_name or f"{doc_path.stem}.pdf"
         
         with open(doc_path, "r", encoding="utf-8") as f:
-            parent_chunks = self.__parent_splitter.split_text(f.read())
+            return self.create_chunks_text(f.read(), doc_path, source_name)
+
+    def create_chunks_text(self, text, doc_path, source_name):
+        """Split in memory so callers can retain per-page provenance."""
+        parent_chunks = self.__parent_splitter.split_text(text)
         
         merged_parents = self.__merge_small_parents(parent_chunks)
         split_parents = self.__split_large_parents(merged_parents)

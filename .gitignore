@@ -18,3 +18,10 @@ rag_evaluation_*.png
 notebooks/ragas_*.csv
 notebooks/rag_evaluation_*.csv
 notebooks/rag_evaluation_*.png
+.research-data/
+
+# Local environments and tools
+.venv
+.ruff_cache/
+.env.*
+!.env.example
